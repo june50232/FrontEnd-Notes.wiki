@@ -1,0 +1,1 @@
+https://betterprogramming.pub/how-suspense-works-in-react-18-c7617a50447f
